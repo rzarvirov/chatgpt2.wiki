@@ -1,5 +1,7 @@
-* Add advertising via yandex
-* Add premium balance indicator.
-* Add boosty link.
-* Add google registration/login
-* Adjust max_token and other parameters based on model used and account type
+Next MVP
+* Поключить легкую контекстную рекламу через яндекс
+* Добавить индикатор премиум-баланса (лимит запросов к gpt-4)
+* Создать тарифы и разместить на Boosty
+* Добавить типы аккаунта в соответсвии с тарифами
+* Добавить регистрацию/вход через Google
+* Динамически менять max_token (длина контекста) в зависимости от модели использования и типа аккаунта: сейчас ограничение 1000 токенов, gpt-3.5 поддерживает 4000, и gpt-4 8000 (кто заплатил - тому больше)
